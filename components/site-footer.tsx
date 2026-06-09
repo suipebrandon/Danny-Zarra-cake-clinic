@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { MapPin, Phone, Mail, Instagram, Facebook } from 'lucide-react'
+import { MapPin, Phone, Mail } from 'lucide-react'
+import { InstagramIcon, FacebookIcon } from '@/components/brand-icons'
 import { SITE } from '@/lib/site'
 
 export function SiteFooter() {
@@ -27,7 +28,7 @@ export function SiteFooter() {
               aria-label="Instagram"
               className="flex size-9 items-center justify-center rounded-full bg-background text-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
             >
-              <Instagram className="size-4" />
+              <InstagramIcon className="size-4" />
             </a>
             <a
               href={SITE.socials.facebook}
@@ -36,7 +37,7 @@ export function SiteFooter() {
               aria-label="Facebook"
               className="flex size-9 items-center justify-center rounded-full bg-background text-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
             >
-              <Facebook className="size-4" />
+              <FacebookIcon className="size-4" />
             </a>
           </div>
         </div>

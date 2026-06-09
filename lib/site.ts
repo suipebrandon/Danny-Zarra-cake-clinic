@@ -129,6 +129,62 @@ export const TESTIMONIALS = [
   },
 ]
 
+export const COURSES = [
+  {
+    id: 'beginner',
+    name: 'Foundation Class',
+    level: 'Beginner',
+    duration: '2 Weeks',
+    price: '75,000 CFA',
+    featured: false,
+    summary:
+      'Master the essentials — baking perfect sponges, buttercream, basic icing and finishing techniques.',
+    modules: [
+      'Baking science & perfect sponges',
+      'Buttercream & ganache basics',
+      'Crumb-coating & smooth finishes',
+      'Simple piping & borders',
+      'Hygiene & kitchen setup',
+    ],
+  },
+  {
+    id: 'professional',
+    name: 'Professional Masterclass',
+    level: 'Intermediate',
+    duration: '4 Weeks',
+    price: '180,000 CFA',
+    featured: true,
+    summary:
+      'Our signature program — fondant work, tiered cakes, structure and the artistry behind showstopping designs.',
+    modules: [
+      'Everything in Foundation',
+      'Fondant covering & detailing',
+      'Tiered & structured cakes',
+      'Sugar flowers & figurines',
+      'Pricing & client management',
+      'Photography for social media',
+    ],
+  },
+  {
+    id: 'sculptural',
+    name: 'Sculptural Mastery',
+    level: 'Advanced',
+    duration: '6 Weeks',
+    price: '350,000 CFA',
+    featured: false,
+    summary:
+      'Learn to build gravity-defying sculptural cakes — dress cakes, mansion cakes and hyper-realistic creations.',
+    modules: [
+      'Internal structures & support',
+      'Carving & 3D sculpting',
+      'Hyper-realistic painting',
+      'Edible gold & luxury finishes',
+      'Building a premium brand',
+      'Business & studio setup',
+    ],
+  },
+]
+
 export const SERVICES = [
   {
     title: 'Custom Cakes & Sculptures',
