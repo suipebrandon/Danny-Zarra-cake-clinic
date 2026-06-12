@@ -15,7 +15,7 @@ export function TrainingBanner() {
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 md:px-8 lg:grid-cols-2 lg:py-20">
         <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
           <Image
-            src="/images/training.png"
+            src="/realimages/Master class/master class students1.webp"
             alt="Students learning cake decorating at Danny's Zara Cake Clinic training academy"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"

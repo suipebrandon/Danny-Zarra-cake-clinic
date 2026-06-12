@@ -86,8 +86,8 @@ export function OrderForm() {
   const [step, setStep] = useState(0)
   const [data, setData] = useState<FormData>(INITIAL)
 
-  const update = (key: keyof FormData, value: string) =>
-    setData((d) => ({ ...d, [key]: value }))
+  const update = (key: keyof FormData, value: string | null) =>
+    setData((d) => ({ ...d, [key]: value ?? '' }))
 
   const canProceed = () => {
     if (step === 0) return data.occasion && data.date

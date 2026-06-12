@@ -64,7 +64,7 @@ export function RegistrationForm({ defaultCourse }: { defaultCourse?: string }) 
         </div>
         <div className="flex flex-col gap-2">
           <Label htmlFor="reg-course">Course</Label>
-          <Select value={course} onValueChange={setCourse}>
+          <Select value={course} onValueChange={(value) => setCourse(value ?? '')}>
             <SelectTrigger id="reg-course">
               <SelectValue placeholder="Select a program" />
             </SelectTrigger>
@@ -79,7 +79,10 @@ export function RegistrationForm({ defaultCourse }: { defaultCourse?: string }) 
         </div>
         <div className="flex flex-col gap-2">
           <Label htmlFor="reg-exp">Experience Level (optional)</Label>
-          <Select value={experience} onValueChange={setExperience}>
+          <Select
+            value={experience}
+            onValueChange={(value) => setExperience(value ?? '')}
+          >
             <SelectTrigger id="reg-exp">
               <SelectValue placeholder="How much have you baked?" />
             </SelectTrigger>

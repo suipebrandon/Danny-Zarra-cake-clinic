@@ -43,7 +43,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:grid-cols-2">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
             <Image
-              src="/images/founder.png"
+              src="/realimages/Master class/designer cake master class.webp"
               alt="The founder of Danny's Zara Cake Clinic in her studio"
               fill
               className="object-cover"

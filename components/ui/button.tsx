@@ -1,5 +1,6 @@
 import { Button as ButtonPrimitive } from '@base-ui/react/button'
 import { cva, type VariantProps } from 'class-variance-authority'
+import type { ReactElement, ReactNode } from 'react'
 
 import { cn } from '@/lib/utils'
 
@@ -40,18 +41,36 @@ const buttonVariants = cva(
   },
 )
 
+type ButtonBaseProps = ButtonPrimitive.Props & VariantProps<typeof buttonVariants>
+
+type ButtonProps =
+  | (ButtonBaseProps & {
+      asChild: true
+      children: ReactElement
+    })
+  | (ButtonBaseProps & {
+      asChild?: false
+      children?: ReactNode
+    })
+
 function Button({
+  asChild,
   className,
   variant = 'default',
   size = 'default',
+  children,
   ...props
-}: ButtonPrimitive.Props & VariantProps<typeof buttonVariants>) {
+}: ButtonProps) {
   return (
     <ButtonPrimitive
       data-slot="button"
+      render={asChild ? children : undefined}
+      nativeButton={!asChild}
       className={cn(buttonVariants({ variant, size, className }))}
       {...props}
-    />
+    >
+      {asChild ? undefined : children}
+    </ButtonPrimitive>
   )
 }
 

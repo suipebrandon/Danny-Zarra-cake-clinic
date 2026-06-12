@@ -51,7 +51,7 @@ export default function TrainingPage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 md:grid-cols-2">
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
             <Image
-              src="/images/training.png"
+              src="/realimages/Master class/master class students1.webp"
               alt="Students learning cake decorating in a hands-on workshop"
               fill
               className="object-cover"

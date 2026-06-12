@@ -38,7 +38,7 @@ export const CAKES: Cake[] = [
     id: 'royal-dress',
     title: 'The Royal Gown',
     category: 'Sculptural',
-    image: '/images/cake-dress.png',
+    image: '/realimages/Creative Cakes/creativecake1.webp',
     description:
       'A life-inspired sculptural dress cake with cascading hand-piped ruffles and 24k edible gold detailing. A showstopper for grand celebrations.',
     priceFrom: '2,800,000 CFA',
@@ -47,7 +47,7 @@ export const CAKES: Cake[] = [
     id: 'ivory-wedding',
     title: 'Ivory & Gold Wedding',
     category: 'Wedding',
-    image: '/images/cake-wedding.png',
+    image: '/realimages/Creative Cakes/caketradtion1.webp',
     description:
       'A romantic four-tier masterpiece dressed in sugar flowers and delicate gold leaf — crafted for unforgettable weddings.',
     priceFrom: '650,000 CFA',
@@ -56,7 +56,7 @@ export const CAKES: Cake[] = [
     id: 'celebration-birthday',
     title: 'Celebration Couture',
     category: 'Birthday',
-    image: '/images/cake-birthday.png',
+    image: '/realimages/Birthday cakes/cake 2.webp',
     description:
       'A vibrant, joyful birthday cake finished with edible pearls, gold accents and bespoke decorations.',
     priceFrom: '120,000 CFA',
@@ -65,7 +65,7 @@ export const CAKES: Cake[] = [
     id: 'mansion',
     title: 'The Mansion',
     category: 'Sculptural',
-    image: '/images/cake-mansion.png',
+    image: '/realimages/Creative Cakes/caketower.webp',
     description:
       'An architectural marvel — a fully sculpted luxury mansion in cake, hand-detailed down to the windows and doors.',
     priceFrom: '3,500,000 CFA',
@@ -74,7 +74,7 @@ export const CAKES: Cake[] = [
     id: 'bottle',
     title: 'Signature Bottle',
     category: 'Sculptural',
-    image: '/images/cake-bottle.png',
+    image: '/realimages/Branded/cakebrand2.webp',
     description:
       'A hyper-realistic champagne bottle cake that fools every guest — the ultimate luxury surprise piece.',
     priceFrom: '450,000 CFA',
@@ -83,7 +83,7 @@ export const CAKES: Cake[] = [
     id: 'pastries',
     title: 'Pastry Selection',
     category: 'Pastries',
-    image: '/images/pastries.png',
+    image: '/realimages/pasteries/pastery2.webp',
     description:
       'An elegant assortment of chin-chin, glazed doughnuts and decorated cookies, perfect for events and gifting.',
     priceFrom: '15,000 CFA',
@@ -92,7 +92,7 @@ export const CAKES: Cake[] = [
     id: 'corporate',
     title: 'Corporate Signature',
     category: 'Corporate',
-    image: '/images/cake-corporate.png',
+    image: '/realimages/Branded/cakebrand5.webp',
     description:
       'A sleek, brand-aligned celebration cake designed for corporate launches, anniversaries and milestones.',
     priceFrom: '300,000 CFA',
@@ -101,7 +101,7 @@ export const CAKES: Cake[] = [
     id: 'character',
     title: 'Character Creation',
     category: 'Sculptural',
-    image: '/images/cake-character.png',
+    image: '/realimages/Creative Cakes/creativecake.webp',
     description:
       'A whimsical hand-sculpted character cake that brings imagination to life for the little (and big) ones.',
     priceFrom: '180,000 CFA',

@@ -3,11 +3,38 @@ import { Accordion as AccordionPrimitive } from "@base-ui/react/accordion"
 import { cn } from "@/lib/utils"
 import { ChevronDownIcon, ChevronUpIcon } from "lucide-react"
 
-function Accordion({ className, ...props }: AccordionPrimitive.Root.Props) {
+type AccordionProps<Value = unknown> = Omit<
+  AccordionPrimitive.Root.Props<Value>,
+  "defaultValue" | "multiple" | "value"
+> & {
+  collapsible?: boolean
+  defaultValue?: Value | Value[]
+  type?: "single" | "multiple"
+  value?: Value | Value[]
+}
+
+function toArray<Value>(value: Value | Value[] | undefined) {
+  if (value === undefined) return undefined
+  return Array.isArray(value) ? value : [value]
+}
+
+function Accordion<Value = unknown>({
+  className,
+  collapsible,
+  defaultValue,
+  type,
+  value,
+  ...props
+}: AccordionProps<Value>) {
+  void collapsible
+
   return (
     <AccordionPrimitive.Root
       data-slot="accordion"
       className={cn("flex w-full flex-col", className)}
+      defaultValue={toArray(defaultValue)}
+      multiple={type === "multiple"}
+      value={toArray(value)}
       {...props}
     />
   )

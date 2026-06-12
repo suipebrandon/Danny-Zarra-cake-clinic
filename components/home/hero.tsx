@@ -49,7 +49,7 @@ export function Hero() {
         <div className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-primary/10 sm:aspect-square lg:aspect-[4/5]">
             <Image
-              src="/images/hero-cake.png"
+              src="/realimages/Hero/hero.webp"
               alt="A spectacular luxury multi-tier sculptural cake by Danny's Zara Cake Clinic"
               fill
               priority
