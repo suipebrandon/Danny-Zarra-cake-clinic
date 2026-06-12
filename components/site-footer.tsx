@@ -124,7 +124,13 @@ export function SiteFooter() {
             &copy; {new Date().getFullYear()} Danny&apos;s Zara Cake Clinic. All
             rights reserved.
           </p>
-          <p>Limbe &middot; Buea &middot; Yaoundé &middot; Worldwide delivery</p>
+          <div className="flex flex-col items-center gap-2 md:flex-row">
+            <p>Limbe &middot; Buea &middot; Yaoundé &middot; Worldwide delivery</p>
+            <span className="hidden md:inline" aria-hidden="true">
+              &middot;
+            </span>
+            <p>Developed by BDTech</p>
+          </div>
         </div>
       </div>
     </footer>
